@@ -135,17 +135,3 @@ cloud-mail
 │   ├── package.json            # 專案相依套件
 └── └── env.release             # 專案設定檔
 ```
-
-## 贊助支持
-
-<a href="https://doc.skymail.ink/support.html">
-    <img width="170px" src="./doc/images/support.png" alt="贊助支持">
-</a>
-
-## 授權條款
-
-本專案採用 [MIT](LICENSE) 授權條款。
-
-## 社群交流
-
-[Telegram](https://t.me/cloud_mail_tg)
